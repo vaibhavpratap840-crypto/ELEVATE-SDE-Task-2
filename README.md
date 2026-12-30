@@ -65,10 +65,10 @@ ELEVATE-SDE-Task-2/
 ![Verify Certificate](screenshots/verify.png)
 
 ### 5. Admin Login Page
-![Admin Login](screenshots/admin-login.png)
+![Admin Login](screenshots/Admin-login.png)
 
 ### 6. Admin Applications Page
-![Admin Applications](screenshots/admin-applications.png)
+![Admin Applications](screenshots/Admin-Applications.png)
 
 ### 7. Admin Certificates Page
 ![Admin Certificates](screenshots/admin-certificates.png)
