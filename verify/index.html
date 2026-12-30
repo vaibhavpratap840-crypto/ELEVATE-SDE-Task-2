@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Verify Certificate - CredVault</title>
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body data-page="verify">
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="../index.html" class="brand">
+        <span class="brand-badge">CV</span>
+        CredVault
+      </a>
+      <nav class="nav-links">
+        <a href="../index.html">Home</a>
+        <a href="../request/index.html">Request Certificate</a>
+        <a href="../track/index.html">Track Application</a>
+        <a href="index.html" class="active">Verify Certificate</a>
+        <a href="../admin/login/index.html" class="nav-admin">Admin Login</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container container-narrow">
+    <div class="page-header">
+      <div>
+        <h1>Verify Certificate</h1>
+        <p>Enter a Certificate ID to verify its authenticity and current status.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <form id="verifyForm" novalidate>
+        <div class="form-group" style="margin-bottom: 6px;">
+          <label for="certificateId">Certificate ID</label>
+          <div class="inline-search">
+            <input type="text" id="certificateId" class="form-control" placeholder="e.g. #CERT-0001" />
+            <button type="submit" class="btn btn-primary">Verify</button>
+          </div>
+          <span class="error-text" id="verifyInputError"></span>
+        </div>
+        <p class="helper-hint">
+          Sample IDs: <code>#CERT-0001</code> (Valid), <code>#CERT-0002</code> (Revoked)
+        </p>
+      </form>
+
+      <div id="verifyResult" class="result-card hidden">
+        <div class="result-header">
+          <h2>Certificate Record</h2>
+          <span id="resCertStatus" class="badge">Valid</span>
+        </div>
+        <div class="detail-list">
+          <div class="detail-item">
+            <span class="label">Certificate ID</span>
+            <span class="value" id="resCertId">-</span>
+          </div>
+          <div class="detail-item">
+            <span class="label">Name</span>
+            <span class="value" id="resCertName">-</span>
+          </div>
+          <div class="detail-item">
+            <span class="label">Phone</span>
+            <span class="value" id="resCertPhone">-</span>
+          </div>
+          <div class="detail-item">
+            <span class="label">Issued On Date</span>
+            <span class="value" id="resCertDate">-</span>
+          </div>
+        </div>
+      </div>
+
+      <div id="verifyNotFound" class="alert alert-danger hidden">
+        <div class="alert-title">Not Found</div>
+        <p id="verifyNotFoundMsg"></p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    &copy; 2026 CredVault &mdash; Digital Certificate Issuing &amp; Verification Platform
+  </footer>
+
+  <script src="../js/data.js"></script>
+  <script src="../js/app.js"></script>
+</body>
+</html>
